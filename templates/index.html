@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>AI Exam Guardian</title>
+</head>
+
+<body>
+
+<h1>AI Online Exam Guardian System</h1>
+
+<button onclick="startExam()">
+Start Exam
+</button>
+
+<script>
+
+function startExam(){
+
+    fetch('/start_exam')
+    .then(response => response.text())
+    .then(data => {
+        alert(data);
+    });
+
+}
+
+document.addEventListener("visibilitychange", function(){
+
+    if(document.hidden){
+        alert("WARNING: Tab Switching Detected");
+    }
+
+});
+
+</script>
+
+</body>
+</html>

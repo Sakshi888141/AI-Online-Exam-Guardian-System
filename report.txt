@@ -1,0 +1,5 @@
+AI ONLINE EXAM GUARDIAN REPORT
+---------------------------------
+Final Trust Score: 35
+No Face Violations: 65
+Multiple Face Violations: 0
